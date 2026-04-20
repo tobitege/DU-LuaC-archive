@@ -26,7 +26,7 @@
   "homepage": "https://github.com/wolfe-labs/DU-LuaC#readme",
   "dependencies": {
     "@wolfe-labs/luamin": "^1.54.0",
-    "axios": "^0.24.0",
+    "axios": "^0.31.0",
     "clipboardy": "^3.0.0",
     "colors": "^1.4.0",
     "fs-extra": "^9.1.0",
